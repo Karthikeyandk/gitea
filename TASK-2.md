@@ -1,22 +1,12 @@
 \# Task 2: Automate Local Project Setup
 
-
-
 \## Objective
-
-
 
 Created a shell script to automate the process of building and running the Gitea project locally.
 
-
-
 \## Work Completed
 
-
-
 The `setup-gitea.sh` script performs the following steps:
-
-
 
 1\. Checks whether required tools are installed.
 
@@ -36,15 +26,9 @@ The `setup-gitea.sh` script performs the following steps:
 
 9\. Provides error handling and clear status messages.
 
-
-
 \## Required Tools
 
-
-
 The script checks for:
-
-
 
 \- Git
 
@@ -56,17 +40,10 @@ The script checks for:
 
 \- Make
 
-
-
 \## How to Run
 
-
-
 From the Gitea project directory:
-
-
 
 ```bash
 
 ./setup-gitea.sh
-
